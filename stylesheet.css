@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.products{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    border:1px solid #ccc;
+    padding:20px;
+}
+.product img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
